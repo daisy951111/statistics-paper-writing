@@ -1,6 +1,6 @@
 # Statistics Paper Writing
 
-[![Download ZIP · 下载完整项目](https://img.shields.io/badge/Download-ZIP-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daisy951111/statistics-paper-writing/archive/refs/heads/main.zip) [![Read Online · 在线精读](https://img.shields.io/badge/Read-Online-08796B?style=for-the-badge)](https://daisy951111.github.io/statistics-paper-writing/)
+[![Download ZIP · 下载标准安装包 v1.0.0](https://img.shields.io/badge/Download-ZIP-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daisy951111/statistics-paper-writing/releases/download/v1.0.0/statistics-paper-writing.zip) [![Read Online · 在线精读](https://img.shields.io/badge/Read-Online-08796B?style=for-the-badge)](https://daisy951111.github.io/statistics-paper-writing/)
 
 [安装教程](#安装与使用) · [论文索引](corpus/README.md) · [示例](examples/README.md) · [版本](https://github.com/daisy951111/statistics-paper-writing/releases) · [English](#english)
 
@@ -34,9 +34,12 @@
 
 ### 准备文件
 
-1. [下载完整项目 ZIP](https://github.com/daisy951111/statistics-paper-writing/archive/refs/heads/main.zip)。顶部按钮始终下载 `main` 分支当前内容。需要复现特定版本时，从 [Releases](https://github.com/daisy951111/statistics-paper-writing/releases) 选择已发布版本的 **Source code (zip)**。
-2. 解压后找到直接包含 [SKILL.md](SKILL.md) 的文件夹。将这个文件夹从 `statistics-paper-writing-main` 或带版本号的名称改为 `statistics-paper-writing`。保留其中的 `references/`、`corpus/`、`scripts/` 等目录。
-3. 网页版若要求上传 ZIP，请把改名后的**整个文件夹**重新压缩为 `statistics-paper-writing.zip`。打开压缩包后，应能按 `statistics-paper-writing/SKILL.md` 找到入口。本地助手可直接使用解压后的文件夹。
+点击顶部的 **Download ZIP**，或直接[下载 v1.0.0 标准安装包](https://github.com/daisy951111/statistics-paper-writing/releases/download/v1.0.0/statistics-paper-writing.zip)。打开 `statistics-paper-writing.zip`，确认第一层文件夹是 `statistics-paper-writing`，打开该文件夹就能看到 [SKILL.md](SKILL.md)。
+
+- **网页版助手**若支持导入 ZIP，直接上传下载的压缩包。
+- **本地助手**请先解压，再按[安装位置](#本地助手)复制整个 `statistics-paper-writing` 文件夹，保留其中的语料、脚本和参考资料。
+
+如果文件夹名带有 `-main` 或 `-1.0.0` 等后缀，请先解压，把直接包含 `SKILL.md` 的文件夹改名为 `statistics-paper-writing`。需要上传 ZIP 时，重新压缩整个文件夹，确保包内路径为 `statistics-paper-writing/SKILL.md`。
 
 安装前请检查指令和脚本。手稿放在自己的工作目录中，公开仓库无需接收任何稿件或研究数据。使用在线助手时遵守所在单位和合作者的保密要求。
 
@@ -45,13 +48,13 @@
 **ChatGPT** · [官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
 1. 在侧边栏打开 **Plugins → Skills → Add → Upload from your computer**。入口取决于账号和工作区权限。
-2. 按上传窗口接受的格式选择技能包。若接受 ZIP，选择上一步重新压缩的文件。等待扫描完成，按页面提示检查并确认安装。
+2. 按上传窗口接受的格式选择技能包。若接受 ZIP，选择 `statistics-paper-writing.zip`。等待扫描完成，按页面提示检查并确认安装。
 3. 在新对话中输入 `@`，选择 `statistics-paper-writing`，再输入下方的[测试请求](#检查是否生效)。如果没有上传入口，可用[普通对话](#普通对话)方式。
 
 **Claude 网页版** · [导入说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [ZIP 结构](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
 
 1. 在 **Settings → Capabilities** 确认已开启文件创建和代码执行功能。团队账号还可能需要管理员授权。
-2. 打开 **Plugins → Add → Upload plugin**，上传重新打包的 ZIP。若界面显示 **Customize**，则选择 **Customize → Skills → + → Create skill → Upload a skill**。
+2. 打开 **Plugins → Add → Upload plugin**，上传 `statistics-paper-writing.zip`。若界面显示 **Customize**，则选择 **Customize → Skills → + → Create skill → Upload a skill**。
 3. 确认技能可用，在新对话中写明“请使用 statistics-paper-writing”，并说明要审阅哪一节、是否允许改写。
 
 ### 本地助手
@@ -117,15 +120,15 @@ python3 scripts/paragraphs.py --check --stats
 
 ## English
 
-[Download ZIP](https://github.com/daisy951111/statistics-paper-writing/archive/refs/heads/main.zip) · [Read online](https://daisy951111.github.io/statistics-paper-writing/) · [Paper index](corpus/README.md) · [Releases](https://github.com/daisy951111/statistics-paper-writing/releases)
+[Download the v1.0.0 skill package (ZIP)](https://github.com/daisy951111/statistics-paper-writing/releases/download/v1.0.0/statistics-paper-writing.zip) · [Read online](https://daisy951111.github.io/statistics-paper-writing/) · [Paper index](corpus/README.md) · [Releases](https://github.com/daisy951111/statistics-paper-writing/releases)
 
 Statistics Paper Writing helps authors draft and review statistical methods papers. Its Chinese annotations cover 458 Abstract and 2,807 Introduction sentence positions in 60 papers from seven journals. The reader traces 500 Introduction paragraphs. Select a paper ID in the index to compare an abstract with its Introduction.
 
 ### Quick start
 
-1. Download the current branch or a tagged source archive. Extract it and rename the folder that directly contains `SKILL.md` to `statistics-paper-writing`. Keep the supporting folders together.
-2. For Codex, copy the folder into `~/.agents/skills/` and invoke `$statistics-paper-writing`. For Claude Code, use `~/.claude/skills/` and invoke `/statistics-paper-writing`. For Gemini CLI, use `~/.gemini/skills/` and check `/skills list`. In VS Code with GitHub Copilot, place it under `.github/skills/` in your project and select it from the chat slash menu.
-3. For ChatGPT or Claude on the web, check whether your workspace allows skill uploads. If a ZIP is requested, compress the renamed folder so the archive contains `statistics-paper-writing/SKILL.md`. See the [web setup instructions](#网页版助手). You can also paste the [writing instructions](SKILL.md) and selected reference notes into an ordinary chat.
+1. Download the ZIP above and check that it contains `statistics-paper-writing/SKILL.md`. If the folder name ends in `-main` or a version number, extract the archive and rename the folder containing `SKILL.md` to `statistics-paper-writing`. For web uploads, zip the renamed folder again.
+2. For local use, extract the entire folder. For Codex, copy it into `~/.agents/skills/` and invoke `$statistics-paper-writing`. For Claude Code, use `~/.claude/skills/` and invoke `/statistics-paper-writing`. For Gemini CLI, use `~/.gemini/skills/` and check `/skills list`. In VS Code with GitHub Copilot, place it under `.github/skills/` in your project and select it from the chat slash menu.
+3. For ChatGPT or Claude on the web, check whether your workspace allows skill uploads. If ZIP uploads are supported, select `statistics-paper-writing.zip`. See the [web setup instructions](#网页版助手). You can also paste the [writing instructions](SKILL.md) and selected reference notes into an ordinary chat.
 4. Try the request below before sharing a manuscript. The expected Abstract sentence is **A4**.
 
 > Use statistics-paper-writing to read J3 in corpus/guides/JASA.md. Explain how the first paragraph motivates quantile regression and identify the first Abstract sentence that introduces the proposed method. If you cannot read the file, say so.
