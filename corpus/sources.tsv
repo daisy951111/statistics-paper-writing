@@ -1,0 +1,61 @@
+id	group	kind	version	source	A	I
+A1	参考	预印本	预印本 · 2203.00837v4	https://arxiv.org/pdf/2203.00837v4	8	33
+A2	参考	预印本	预印本 · 2212.09009v6	https://arxiv.org/pdf/2212.09009v6	8	116
+A3	参考	预印本	预印本 · 2307.04400v2	https://arxiv.org/pdf/2307.04400v2	7	67
+A4	参考	预印本	预印本 · 2210.08571v3	https://arxiv.org/pdf/2210.08571v3	11	50
+A5	参考	预印本	预印本 · 2211.11959v2	https://arxiv.org/pdf/2211.11959v2	7	79
+A7	参考	预印本	预印本 · 2305.06199v1	https://arxiv.org/pdf/2305.06199v1	12	71
+A8	参考	预印本	预印本 · 2306.01122v1	https://arxiv.org/pdf/2306.01122v1	7	24
+A9	参考	预印本	预印本 · 2306.16406v4	https://arxiv.org/pdf/2306.16406v4	10	60
+A10	参考	预印本	预印本 · 2304.06993v2	https://arxiv.org/pdf/2304.06993v2	5	68
+B1	参考	预印本	预印本 · 2212.12940v4	https://arxiv.org/pdf/2212.12940v4	6	30
+B2	参考	预印本	预印本 · 1911.02029v6	https://arxiv.org/pdf/1911.02029v6	6	34
+B3	参考	预印本	预印本 · 2311.12726v3	https://arxiv.org/pdf/2311.12726v3	6	34
+B4	参考	预印本	预印本 · 2310.16989v2	https://arxiv.org/pdf/2310.16989v2	7	116
+B5	参考	预印本	预印本 · 2210.10171v3	https://arxiv.org/pdf/2210.10171v3	11	46
+B6	参考	预印本	预印本 · 2401.00987v1	https://arxiv.org/html/2401.00987v1	7	25
+B8	参考	预印本	预印本 · 2306.04177v3	https://arxiv.org/pdf/2306.04177v3	5	67
+B9	参考	预印本	预印本 · 2111.02927v2	https://arxiv.org/pdf/2111.02927v2	8	17
+B10	练习	预印本	预印本 · 2306.07362v2	https://arxiv.org/pdf/2306.07362v2	8	70
+C1	参考	期刊正文	期刊正文 · 排版版，末段参照出版页	https://www.researchgate.net/publication/378872789_Bayesian_variable_selection_for_matrix_autoregressive_models	4	44
+C2	参考	预印本	预印本 · 2310.07002v2	https://arxiv.org/pdf/2310.07002v2	9	35
+C3	参考	期刊正文	期刊正文	https://publicatt.unicatt.it/retrieve/7900d74a-2ee0-4211-933c-3add70c8267b/s11222-025-10608-8.pdf	7	26
+C4	参考	期刊正文	期刊正文	https://dinhngockhanh.github.io/assets/pdf/dinh2025approximate.pdf	7	34
+C5	参考	预印本	预印本 · 2408.07365v1	https://arxiv.org/pdf/2408.07365v1	5	29
+C6	参考	期刊正文	期刊正文	https://link.springer.com/article/10.1007/s11222-025-10820-6	8	24
+C7	参考	预印本	预印本 · 2501.07668v2	https://arxiv.org/pdf/2501.07668v2	4	34
+C8	参考	预印本	预印本 · 2306.01521v2	https://arxiv.org/pdf/2306.01521v2	5	56
+C9	参考	预印本	预印本 · 2205.02617v3	https://arxiv.org/pdf/2205.02617v3	7	36
+J1	参考	预印本	预印本 · 2106.06602v1	https://arxiv.org/pdf/2106.06602v1	9	32
+J2	参考	作者稿	作者稿	https://pmc.ncbi.nlm.nih.gov/articles/PMC10812838/	7	40
+J3	参考	期刊正文	期刊正文	https://public.websites.umich.edu/~yili/hdcqr.pdf	8	33
+J4	参考	期刊正文	期刊正文	https://faculty.ecnu.edu.cn/_upload/article/files/90/da/84a419fb400e99cac1c50b5250b6/e88e87ff-9392-45cf-862e-3a6d12c57929.pdf	7	27
+J5	参考	预印本	预印本 · 2111.01640v2	https://arxiv.org/pdf/2111.01640v2	5	60
+J6	参考	作者稿	作者稿	https://pmc.ncbi.nlm.nih.gov/articles/PMC11213555/	9	77
+J7	参考	预印本	预印本 · 2106.02127v2	https://arxiv.org/pdf/2106.02127v2	9	45
+J9	参考	预印本	预印本 · 2112.09851v3	https://arxiv.org/pdf/2112.09851v3	7	57
+J11	练习	预印本	预印本 · 2004.03683v2	https://arxiv.org/pdf/2004.03683v2	8	39
+M1	参考	期刊正文	期刊正文	https://academic.oup.com/biometrics/article/80/4/ujae110/7821101	7	40
+M2	参考	预印本	预印本 · 2303.01186v3	https://arxiv.org/pdf/2303.01186v3	8	51
+M3	参考	期刊正文	期刊正文	https://academic.oup.com/biometrics/article-pdf/81/3/ujaf086/63892436/ujaf086.pdf	10	32
+M5	参考	期刊正文	期刊正文	https://doi.org/10.1093/biomtc/ujae028	9	47
+M6	参考	期刊正文	期刊正文	https://academic.oup.com/biometrics/article-pdf/80/1/ujad016/56450653/ujad016.pdf	10	34
+M7	参考	预印本	预印本 · 2309.03714v2	https://arxiv.org/pdf/2309.03714v2	7	34
+M8	参考	期刊正文	期刊正文	https://academic.oup.com/biometrics/article-pdf/80/1/ujad023/56700255/ujad023.pdf	6	27
+M9	练习	预印本	预印本 · 2306.08084v1	https://arxiv.org/pdf/2306.08084v1	6	15
+R1	参考	预印本	预印本 · 2104.06911v5	https://arxiv.org/pdf/2104.06911v5	9	57
+R2	参考	预印本	预印本 · 2208.07014v2	https://arxiv.org/pdf/2208.07014v2	10	67
+R3	参考	期刊正文	期刊正文	https://academic.oup.com/jrsssb/article/87/1/132/7879578	5	79
+R4	参考	预印本	预印本 · 2403.03868v3	https://arxiv.org/pdf/2403.03868v3	7	62
+R5	参考	预印本	预印本 · 2207.05019v2	https://arxiv.org/pdf/2207.05019v2	7	27
+R6	参考	期刊正文	期刊正文	https://academic.oup.com/jrsssb/advance-article-pdf/doi/10.1093/jrsssb/qkae084/58883636/qkae084.pdf	7	54
+R8	参考	预印本	预印本 · 2109.01933v1	https://arxiv.org/pdf/2109.01933v1	9	49
+R10	练习	预印本	预印本 · 2303.16843v3	https://arxiv.org/pdf/2303.16843v3	7	76
+S1	参考	期刊正文	期刊正文	https://pmc.ncbi.nlm.nih.gov/articles/PMC11589047/	6	30
+S2	参考	作者稿	作者稿	https://pmc.ncbi.nlm.nih.gov/articles/PMC10841700/	5	24
+S3	参考	期刊正文	期刊正文	https://pmc.ncbi.nlm.nih.gov/articles/PMC13055431/	10	22
+S4	参考	期刊正文	期刊正文	https://pmc.ncbi.nlm.nih.gov/articles/PMC11840476/	10	57
+S6	参考	期刊正文	期刊正文	https://pmc.ncbi.nlm.nih.gov/articles/PMC11754725/	10	56
+S7	参考	期刊正文	期刊正文	https://pmc.ncbi.nlm.nih.gov/articles/PMC11983264/	9	35
+S8	参考	预印本	预印本 · medRxiv v3	https://www.medrxiv.org/content/10.1101/2024.04.23.24306230v3.full.pdf	10	60
+S9	练习	期刊正文	期刊正文	https://pmc.ncbi.nlm.nih.gov/articles/PMC10946853/	10	37

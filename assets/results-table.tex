@@ -1,0 +1,24 @@
+% Fragment for an existing LaTeX manuscript. One scalar estimand per table.
+% Replace all TODO markers and confirm the denominator before submission.
+\begin{table}[htbp]
+\centering
+\caption{Estimation of [TODO target and unit] in [TODO setting].}
+\label{tab:statmethod-results}
+\begin{tabular}{lrrrrrr}
+\hline
+Method & Fits & Bias & RMSE & Intervals & CP & Length \\
+\hline
+{[TODO A]} & -- & -- & -- & -- & -- & -- \\
+{[TODO B]} & -- & -- & -- & -- & -- & -- \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}
+\footnotesize
+Fits counts successful fits out of [TODO] replicates.
+Bias and root mean squared error (RMSE) use [TODO evaluation set].
+Coverage probability (CP) and mean length refer to the available
+[TODO nominal level] intervals for [TODO target and conditioning event].
+[TODO Report failures, selection counts if relevant, and Monte Carlo uncertainty.]
+\end{minipage}
+\end{table}
