@@ -1,16 +1,20 @@
 # Statistics Paper Writing
 
-**统计方法论文写作与精读**　·　[在线阅读引言](https://daisy951111.github.io/statistics-paper-writing/)　·　[60 篇论文索引](corpus/README.md)　·　[使用示例](examples/README.md)　·　[English](#english)
+[![Download ZIP · 下载完整项目](https://img.shields.io/badge/Download-ZIP-0969DA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daisy951111/statistics-paper-writing/archive/refs/heads/main.zip) [![Read Online · 在线精读](https://img.shields.io/badge/Read-Online-08796B?style=for-the-badge)](https://daisy951111.github.io/statistics-paper-writing/)
 
-读一篇方法论文，先看作者怎样让读者理解研究背景，再看文献回顾中的哪一处限制真正引出了新方法。这里提供统计论文写作指令、带中文批注的语料库和本地检查工具。可以从一段引言开始，也可以追踪摘要中的主张如何在定理、模拟与应用中得到支持。
+[安装教程](#安装与使用) · [论文索引](corpus/README.md) · [示例](examples/README.md) · [版本](https://github.com/daisy951111/statistics-paper-writing/releases) · [English](#english)
 
-| 论文 | 期刊 | 摘要句位 | 引言句位 | 引言自然段 |
-|---:|---:|---:|---:|---:|
-| 60 | 7 | 458 | 2,807 | 500 |
+**统计方法论文写作与精读**
 
-## 从哪里开始
+从 60 篇论文中学习如何用研究背景引出统计问题，用定理和实验说明方法的适用范围。也可以让 AI 助手对照范例审阅你的稿件。
 
-**直接阅读。** 打开[阅读页](https://daisy951111.github.io/statistics-paper-writing/)，输入论文编号，先读首段和次段，再切换到全部段落。点击柱形可跳到对应段落，展开批注查看每句的功能和定位词。下载 [index.html](index.html) 后可离线使用，原文链接需联网。在[论文索引](corpus/README.md)点击编号，即可对照摘要逐句批注与引言段落分析。也可以直接浏览 [Statistics and Computing 的 9 篇论文](corpus/guides/SC.md)。
+| 样本 | 摘要 | 引言 |
+|---|---|---|
+| 7 种期刊 · 60 篇 | 458 个句位 | 2,807 个句位 · 500 个自然段 |
+
+## 先读一篇
+
+打开[阅读页](https://daisy951111.github.io/statistics-paper-writing/)，输入论文编号，先读首段和次段，再切换到全部段落。点击柱形可跳到对应段落，展开批注查看每句的功能和定位词。解压项目后用浏览器打开 [index.html](index.html) 即可离线阅读，原文链接需联网。在[论文索引](corpus/README.md)点击编号，即可对照摘要逐句批注与引言段落分析。也可以直接浏览 [Statistics and Computing 的 9 篇论文](corpus/guides/SC.md)。
 
 | 读者关心的问题 | 先看哪篇 | 阅读时留意 |
 |---|---|---|
@@ -18,11 +22,72 @@
 | 怎样让不同的应用指向同一个模型 | [C8 · Statistics and Computing](https://doi.org/10.1007/s11222-025-10629-3) | 两个领域的案例怎样共用多响应结构。 |
 | 已有方法能工作，为什么还需要新构造 | [C6 · Statistics and Computing](https://doi.org/10.1007/s11222-025-10820-6) | 从重抽样中的频率出发，辨别哪些概率仍需推断。 |
 
-**用作写作助手。** 从本页选择 Code → Download ZIP，解压后保留目录结构。在能读取本地项目的助手中打开解压后的目录，指定 [SKILL.md](SKILL.md) 为写作指南。支持本地技能的工具可将完整目录命名为 `statistics-paper-writing`，放入该工具指定的技能目录。让助手在本地读取你提供的稿件，无需把稿件传到公开仓库。
+## 安装与使用
 
-> 请按 SKILL.md 审阅我提供的 Introduction。只分析，不改稿。先用一句话概括主线，再逐段指出本段新增了什么、末句如何引出下一段、哪些相邻段可以合并。对照同一统计问题的两篇参考论文，保留论断的适用条件。
+只想阅读论文批注时，打开[在线阅读页](https://daisy951111.github.io/statistics-paper-writing/)即可。使用 AI 助手时，选择下面一种方式。
 
-**本地检索。** 以下命令在项目根目录运行，使用 Python 3.9 或更高版本，只需标准库。Windows 下可用 `py` 替换 `python3`。
+| 使用环境 | 从这里开始 |
+|---|---|
+| ChatGPT 或 Claude 网页版 | [导入技能](#网页版助手) |
+| Codex、Claude Code、Gemini CLI 或 VS Code 中的 GitHub Copilot | [安装到本地](#本地助手) |
+| 没有技能入口，或只想临时审阅一段文字 | [在普通对话中使用](#普通对话) |
+
+### 准备文件
+
+1. [下载完整项目 ZIP](https://github.com/daisy951111/statistics-paper-writing/archive/refs/heads/main.zip)。顶部按钮始终下载 `main` 分支当前内容。需要复现特定版本时，从 [Releases](https://github.com/daisy951111/statistics-paper-writing/releases) 选择已发布版本的 **Source code (zip)**。
+2. 解压后找到直接包含 [SKILL.md](SKILL.md) 的文件夹。将这个文件夹从 `statistics-paper-writing-main` 或带版本号的名称改为 `statistics-paper-writing`。保留其中的 `references/`、`corpus/`、`scripts/` 等目录。
+3. 网页版若要求上传 ZIP，请把改名后的**整个文件夹**重新压缩为 `statistics-paper-writing.zip`。打开压缩包后，应能按 `statistics-paper-writing/SKILL.md` 找到入口。本地助手可直接使用解压后的文件夹。
+
+安装前请检查指令和脚本。手稿放在自己的工作目录中，公开仓库无需接收任何稿件或研究数据。使用在线助手时遵守所在单位和合作者的保密要求。
+
+### 网页版助手
+
+**ChatGPT** · [官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+1. 在侧边栏打开 **Plugins → Skills → Add → Upload from your computer**。入口取决于账号和工作区权限。
+2. 按上传窗口接受的格式选择技能包。若接受 ZIP，选择上一步重新压缩的文件。等待扫描完成，按页面提示检查并确认安装。
+3. 在新对话中输入 `@`，选择 `statistics-paper-writing`，再输入下方的[测试请求](#检查是否生效)。如果没有上传入口，可用[普通对话](#普通对话)方式。
+
+**Claude 网页版** · [导入说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [ZIP 结构](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+
+1. 在 **Settings → Capabilities** 确认已开启文件创建和代码执行功能。团队账号还可能需要管理员授权。
+2. 打开 **Plugins → Add → Upload plugin**，上传重新打包的 ZIP。若界面显示 **Customize**，则选择 **Customize → Skills → + → Create skill → Upload a skill**。
+3. 确认技能可用，在新对话中写明“请使用 statistics-paper-writing”，并说明要审阅哪一节、是否允许改写。
+
+### 本地助手
+
+将整个 `statistics-paper-writing` 文件夹复制到下表所列目录，缺少目录时可新建。以 Codex 为例，完成后应能找到 `~/.agents/skills/statistics-paper-writing/SKILL.md`。同一工具只需安装一份。
+
+| 工具与官方说明 | 放置位置 | 在哪里调用 |
+|---|---|---|
+| [Codex CLI 或 IDE 扩展](https://learn.chatgpt.com/docs/build-skills) | 个人目录 `~/.agents/skills/`，或项目下的 `.agents/skills/` | 输入 `/skills` 查看列表，或在提示词中使用 `$statistics-paper-writing`。 |
+| [Claude Code](https://code.claude.com/docs/en/skills) | 个人目录 `~/.claude/skills/`，或项目下的 `.claude/skills/` | 输入 `/statistics-paper-writing`，空格后写审阅要求。 |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | 个人目录 `~/.gemini/skills/`，或项目下的 `.gemini/skills/` | 执行 `/skills reload` 和 `/skills list`，再在请求中写出技能名，按提示确认启用。 |
+| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/customizations/agent-skills) · [VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills) | 当前项目下的 `.github/skills/` | 打开项目，在支持技能的聊天会话中输入 `/`，选中 `statistics-paper-writing`，再补充任务。 |
+
+Windows 用户可在文件资源管理器地址栏输入 `%USERPROFILE%` 打开个人目录。例如，Codex 的完整入口是 `%USERPROFILE%\.agents\skills\statistics-paper-writing\SKILL.md`。macOS 和 Linux 中的 `~` 表示个人目录。
+
+### 普通对话
+
+在 ChatGPT、Claude、Gemini、DeepSeek 等对话界面中，可粘贴 [SKILL.md](SKILL.md) 的正文，并按任务补充材料。例如，审阅引言时，再提供[引言写法](references/introductions.md)和[一篇同领域范例](corpus/guides/JASA.md#j3)的批注。可以上传文件，也可以复制相关段落。助手只能依据它实际读到的内容工作，单独粘贴指令无法自动加载其余语料或运行脚本。
+
+### 检查是否生效
+
+先试一条不需要提供私人手稿的请求。
+
+> 请使用 statistics-paper-writing，读取 corpus/guides/JASA.md 中的 J3。用中文说明 I1–I5 如何建立研究背景、I6 怎样接住上一段，再指出摘要中哪一句首次提出方法。只用文件中的批注回答。若无法读取文件，请明确说明。
+
+**核对结果。** J3 的引言从肺癌异质性和队列研究引出不同生存分位上的关联。I6 引入分位数回归，摘要 A4 首次提出新的推断程序。若助手无法定位 J3，检查安装目录是否多套了一层，并确认它能读取 `corpus/`。普通对话中请直接附上 [J3 批注](corpus/guides/JASA.md#j3)。
+
+### 审阅自己的引言
+
+> 请按 statistics-paper-writing 审阅我提供的 Introduction，只分析，不改稿。用一句话概括主线，再逐段指出本段新增了什么、末句如何引出下一段、哪些相邻段可以合并。选两篇研究问题接近的参考论文作比较。特别检查已有方法能解决什么，以及本文为什么仍需提出新方法。
+
+更多练习见[使用示例](examples/README.md)。已在本地验证 Codex 能识别本技能，其余平台的操作步骤依据各自官方文档整理。菜单名称和可用功能可能因版本或工作区设置而异。
+
+## 本地检索
+
+只有直接运行检索和检查脚本时才需要 Python 3.9 或更高版本。脚本只用标准库。在项目根目录运行以下命令，Windows 下可用 `py` 替换 `python3`。
 
 ~~~sh
 python3 scripts/papers.py --journal "S&C" --brief
@@ -52,13 +117,20 @@ python3 scripts/paragraphs.py --check --stats
 
 ## English
 
-This toolkit helps authors plan and review statistical methods papers. It pairs a [writing guide](SKILL.md) with Chinese annotations for 60 papers from seven journals. The [online reader](https://daisy951111.github.io/statistics-paper-writing/) connects 500 Introduction paragraphs to 2,807 sentence positions. The [journal guides](corpus/README.md) also cover 458 Abstract positions. Select a paper ID to read its annotated abstract alongside an outline of its Introduction. The annotations describe rhetorical functions and give source pointers.
+[Download ZIP](https://github.com/daisy951111/statistics-paper-writing/archive/refs/heads/main.zip) · [Read online](https://daisy951111.github.io/statistics-paper-writing/) · [Paper index](corpus/README.md) · [Releases](https://github.com/daisy951111/statistics-paper-writing/releases)
 
-Download and extract the repository. Open `index.html` locally or run the Python commands above from the project root. No third-party Python packages are required. For an assistant that can read project files, point it to `SKILL.md`, supply the manuscript privately and specify whether to review or revise. One possible request is shown below.
+Statistics Paper Writing helps authors draft and review statistical methods papers. Its Chinese annotations cover 458 Abstract and 2,807 Introduction sentence positions in 60 papers from seven journals. The reader traces 500 Introduction paragraphs. Select a paper ID in the index to compare an abstract with its Introduction.
 
-> Review my Introduction without rewriting it. Identify the research setting, the closest existing method and the specific reason for the proposed change. Explain how each paragraph follows from the previous one. Flag claims that depend on evidence I have not supplied.
+### Quick start
 
-The selection is purposive. The annotations are model-assisted and have not been independently double-coded. Some source versions differ from the published articles. Consult the original work before citing any substantive result.
+1. Download the current branch or a tagged source archive. Extract it and rename the folder that directly contains `SKILL.md` to `statistics-paper-writing`. Keep the supporting folders together.
+2. For Codex, copy the folder into `~/.agents/skills/` and invoke `$statistics-paper-writing`. For Claude Code, use `~/.claude/skills/` and invoke `/statistics-paper-writing`. For Gemini CLI, use `~/.gemini/skills/` and check `/skills list`. In VS Code with GitHub Copilot, place it under `.github/skills/` in your project and select it from the chat slash menu.
+3. For ChatGPT or Claude on the web, check whether your workspace allows skill uploads. If a ZIP is requested, compress the renamed folder so the archive contains `statistics-paper-writing/SKILL.md`. See the [web setup instructions](#网页版助手). You can also paste the [writing instructions](SKILL.md) and selected reference notes into an ordinary chat.
+4. Try the request below before sharing a manuscript. The expected Abstract sentence is **A4**.
+
+> Use statistics-paper-writing to read J3 in corpus/guides/JASA.md. Explain how the first paragraph motivates quantile regression and identify the first Abstract sentence that introduces the proposed method. If you cannot read the file, say so.
+
+To browse offline, open `index.html` in a browser. The optional command-line tools require Python 3.9+ and its standard library. Annotations are model-assisted and have not been independently double-coded. The sample is purposive, and some source versions differ from the published articles. Consult the original papers before citing substantive results.
 
 ## 许可与署名 · License and attribution
 
